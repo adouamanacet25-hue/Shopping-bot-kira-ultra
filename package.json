@@ -1,0 +1,18 @@
+{
+  "name": "shopping-kira-hub",
+  "version": "1.0.0",
+  "description": "Bot Telegram de shopping : annonces automatiques, paiement Telegram Stars, livraison auto en DM, force join.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "telegraf": "^4.16.3"
+  }
+}
